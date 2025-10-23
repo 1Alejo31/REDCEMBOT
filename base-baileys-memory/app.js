@@ -159,7 +159,7 @@ ${seccion_recomendaciones}⏰ Agradecemos su puntualidad.`;
 
             // Enviar imagen con reintentos
             const resultadoImagen = await enviarWhatsAppConReintentos(sock, jid, {
-              image: fs.readFileSync('assets/imagen.jpg'),
+              image: fs.readFileSync('assets/imagen.png'),
               caption: 'REDCEM'
             });
 
